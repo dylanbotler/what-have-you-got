@@ -19,6 +19,7 @@ export const things = [
       ['thank-you-for-the-lamp', 'Thank You for the Lamp', 'Two polite letters. Fold them along the creases.'],
       ['last-seen-wearing-me', 'Last Seen Wearing Me', 'A lost glove has put up a poster for its person. So have the others.'],
       ['never-in', 'Never In', 'Paul has been careful for forty years. Then the minutes go up.'],
+      ['much-mislaid', 'Much Mislaid', 'Somebody owned up. Then there was the rest of the week.'],
     ] },
   { id: 'bell', name: 'A handbell', say: 'You can have the sound on.', turn: 14,
     art: `<path d="M60 8v34" stroke="#7a3b22" stroke-width="13" stroke-linecap="round"/><circle cx="60" cy="102" r="8" fill="${K}"/><path d="M60 38c-20 0-25 14-27 32-1 12-7 18-14 26h82c-7-8-13-14-14-26-2-18-7-32-27-32z" fill="${Y}"/><path d="M34 70h52" stroke="#d99a1c" stroke-width="5"/><path d="M48 48c-4 5-5 11-6 16" stroke="${W}" stroke-width="5" stroke-linecap="round" fill="none"/>`,
