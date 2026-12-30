@@ -9,6 +9,7 @@ export const things = [
       ['hangs-level', 'Hangs Level', 'Letters have weight here. Find the one your word balances on, then hang another word from it.'],
       ['house-by-the-river', 'A House by the River', 'Choose a spot, build a house, and see how many years the river leaves it alone.'],
       ['one-letter-apart', 'One Letter Apart', 'Get from any word to another by changing a letter at a time.'],
+      ['it-came-folded', 'It Came Folded', 'You have the map. The car won’t move until it’s back in the glovebox.'],
     ] },
   { id: 'mug', name: 'A mug', say: 'Sit down with it. These are stories.', turn: 4,
     art: `<path d="M82 48h10a18 18 0 0 1 0 38H82" fill="none" stroke="${B}" stroke-width="10"/><path d="M20 28h66v66a12 12 0 0 1-12 12H32a12 12 0 0 1-12-12z" fill="${B}"/><path d="M20 38h66v10H20zM20 58h66v10H20zM20 78h66v10H20z" fill="${W}"/><ellipse cx="53" cy="28" rx="33" ry="8" fill="${B}"/><ellipse cx="53" cy="28" rx="27" ry="5" fill="#a8572e"/>`,
