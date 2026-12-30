@@ -36,6 +36,7 @@ export const things = [
       ['there-was-a-street', 'There Was a Street Here', 'The buildings have gone. The trees still have the shape of them.'],
       ['chip-away', 'Chip Away', 'A block casts three letters. Take cubes off it without changing a shadow.'],
       ['not-on-my-map', 'Not on My Map', 'Six maps of one small village. Whatever’s lost is on somebody else’s.'],
+      ['listed-twice', 'Listed Twice', 'Two knots, or one drawn twice? Rub a bit out and draw it back another way.'],
     ] },
   { id: 'scissors', name: 'Scissors', say: 'And a printer, if you have one. If you don’t, they can all be seen on their pages too.', turn: -20,
     art: `<path d="M38 82L78 8c5 6 5 14 2 21L52 86z" fill="${S}"/><path d="M82 82L42 8c-5 6-5 14-2 21l28 57z" fill="${D}"/><circle cx="60" cy="52" r="4" fill="${K}"/><ellipse cx="36" cy="94" rx="14" ry="16" fill="none" stroke="${R}" stroke-width="9"/><ellipse cx="84" cy="94" rx="14" ry="16" fill="none" stroke="${R}" stroke-width="9"/>`,
